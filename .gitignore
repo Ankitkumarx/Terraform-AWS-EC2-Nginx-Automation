@@ -1,0 +1,31 @@
+# SSH Keys
+terra-key-ec2
+terra-key-ec2.pub
+
+# Terraform State Files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform Cache
+.terraform/
+.terraform.lock.hcl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.local
+
+# Sensitive files
+*.pem
+*.key
